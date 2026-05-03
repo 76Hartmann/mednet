@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Casos clinicos | MedNet Salud</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div id="nav"></div>
+    <main class="container">
+        <h1>Casos clinicos</h1>
+        <div id="message"></div>
+
+        <section id="createCaseCard" class="card hidden">
+            <h2>Crear caso clinico</h2>
+            <form id="caseForm">
+                <div class="grid">
+                    <div>
+                        <label for="titulo">Titulo</label>
+                        <input id="titulo" name="titulo" required placeholder="Ej. Dolor toracico agudo">
+                    </div>
+                    <div>
+                        <label for="id_asignatura">Asignatura</label>
+                        <select id="id_asignatura" name="id_asignatura" required></select>
+                    </div>
+                </div>
+
+                <label for="descripcion">Descripcion</label>
+                <textarea id="descripcion" name="descripcion" placeholder="Objetivo academico o descripcion breve"></textarea>
+
+                <label for="contexto_paciente">Contexto del paciente</label>
+                <textarea id="contexto_paciente" name="contexto_paciente" required placeholder="Datos del paciente, motivo de consulta, antecedentes, signos, sintomas..."></textarea>
+
+                <label for="diagnostico_referencia">Diagnostico de referencia</label>
+                <textarea id="diagnostico_referencia" name="diagnostico_referencia" placeholder="Diagnostico esperado o explicacion para el docente"></textarea>
+
+                <h3>Preguntas</h3>
+                <div id="questionsContainer"></div>
+                <button type="button" class="secondary" id="addQuestionBtn">Agregar pregunta</button>
+                <button type="submit">Publicar caso</button>
+            </form>
+        </section>
+
+        <section class="card">
+            <h2>Listado de casos</h2>
+            <div id="casesList" class="grid"></div>
+        </section>
+    </main>
+    <script src="js/app.js"></script>
+    <script src="js/casos.js"></script>
+</body>
+</html>

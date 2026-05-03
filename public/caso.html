@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Vista de caso | MedNet Salud</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div id="nav"></div>
+    <main class="container">
+        <a href="casos.html">&larr; Volver a casos</a>
+        <div id="message"></div>
+
+        <section id="caseDetail" class="card"></section>
+
+        <section id="answerCard" class="card hidden">
+            <h2>Responder caso</h2>
+            <form id="answerForm"></form>
+        </section>
+
+        <section id="studentResultCard" class="card hidden">
+            <h2>Mi resultado</h2>
+            <div id="studentResult"></div>
+        </section>
+
+        <section id="teacherResultCard" class="card hidden">
+            <h2>Resultados del caso</h2>
+            <div id="teacherResults"></div>
+        </section>
+    </main>
+    <script src="js/app.js"></script>
+    <script src="js/caso.js"></script>
+</body>
+</html>

@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Usuarios | MedNet Salud</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div id="nav"></div>
+    <main class="container">
+        <h1>Usuarios</h1>
+        <div id="message"></div>
+
+        <section class="card">
+            <h2>Crear usuario</h2>
+            <form id="userForm" class="grid">
+                <div>
+                    <label for="nombre">Nombre</label>
+                    <input id="nombre" name="nombre" required placeholder="Nombre completo">
+                </div>
+                <div>
+                    <label for="email">Email</label>
+                    <input id="email" name="email" type="email" required placeholder="usuario@correo.com">
+                </div>
+                <div>
+                    <label for="password">Password</label>
+                    <input id="password" name="password" type="password" required minlength="6" placeholder="Minimo 6 caracteres">
+                </div>
+                <div>
+                    <label for="rol">Rol</label>
+                    <select id="rol" name="rol">
+                        <option value="ESTUDIANTE">ESTUDIANTE</option>
+                        <option value="DOCENTE">DOCENTE</option>
+                        <option value="ADMIN">ADMIN</option>
+                    </select>
+                </div>
+                <div>
+                    <button type="submit">Crear usuario</button>
+                </div>
+            </form>
+        </section>
+
+        <section class="card">
+            <h2>Listado de usuarios</h2>
+            <div id="usersTable" class="table-wrapper"></div>
+        </section>
+    </main>
+    <script src="js/app.js"></script>
+    <script src="js/usuarios.js"></script>
+</body>
+</html>
